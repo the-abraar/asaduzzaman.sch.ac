@@ -1,0 +1,164 @@
+---
+layout: default
+---
+<section class="hero">
+  <div class="id">
+    <p class="label">Civil Engineer · Structural Design &amp; Sustainable Materials</p>
+    <h1>Engr. Mohammad <br>Asaduzzaman Parvez <span>(Mishal)</span></h1>
+  </div>
+  <dl class="titleblock">
+    <div><dt>Discipline</dt><dd>Civil · Structural</dd></div>
+    <div><dt>Current study</dt><dd>M.Sc. Environmental Sciences</dd></div>
+    <div><dt>Location</dt><dd>Dhaka, Bangladesh</dd></div>
+    <div><dt>Revised</dt><dd>{{ site.time | date: "%b %Y" }}</dd></div>
+  </dl>
+  <figure>
+    <svg viewBox="0 0 800 250" role="img" aria-labelledby="fig-t">
+      <title id="fig-t">Simply supported beam under uniform load, with its parabolic bending moment diagram</title>
+      <g class="thin">
+        <path d="M60 30H740"/>
+        <path d="M60 30v34M128 30v34M196 30v34M264 30v34M332 30v34M400 30v34M468 30v34M536 30v34M604 30v34M672 30v34M740 30v34"/>
+        <path d="M55 56l5 9 5-9M123 56l5 9 5-9M191 56l5 9 5-9M259 56l5 9 5-9M327 56l5 9 5-9M395 56l5 9 5-9M463 56l5 9 5-9M531 56l5 9 5-9M599 56l5 9 5-9M667 56l5 9 5-9M735 56l5 9 5-9"/>
+        <path d="M42 100h36M722 100h36M60 110v126M740 110v126" stroke-dasharray="4 4"/>
+      </g>
+      <path class="heavy" d="M60 70H740"/>
+      <path class="thin" d="M60 74l-14 22h28zM740 74l-14 22h28z"/>
+      <circle class="thin" cx="735" cy="99" r="3"/><circle class="thin" cx="745" cy="99" r="3"/>
+      <path class="moment" d="M60 130Q400 310 740 130Z"/>
+      <path class="thin" d="M400 130v90" stroke-dasharray="4 4"/>
+      <text x="400" y="20" text-anchor="middle">w</text>
+      <text x="400" y="112" text-anchor="middle">L</text>
+      <text x="400" y="240" text-anchor="middle">M max = wL² / 8</text>
+    </svg>
+    <figcaption>Fig. 1. Bending moment in a simply supported beam under uniform load.</figcaption>
+  </figure>
+</section>
+
+<section id="profile">
+  <h2><span>01</span> Profile</h2>
+  <div>
+    <p class="lead">I am a civil engineer with hands-on experience in structural design, quantity estimation and BOQ preparation across residential, hospital and industrial (RMG) projects.</p>
+    <p>I then moved into technical sales of Sika construction chemicals to see how the industry is adopting environmentally friendly materials. I am now developing toward engineering work that combines structural fundamentals with sustainability and analytical accuracy.</p>
+  </div>
+</section>
+
+<section id="research">
+  <h2><span>02</span> Research</h2>
+  <div>
+    <h3>Interests</h3>
+    <ul class="grid">
+      <li><b>Environmental &amp; analytical engineering</b>Wastewater treatment, and the measurement and analysis behind it.</li>
+      <li><b>Sustainable construction materials</b>How environmentally friendly materials are adopted on real sites.</li>
+      <li><b>Structural design &amp; safety</b>Load paths, code compliance and efficient member sizing.</li>
+    </ul>
+    <h3>Thesis</h3>
+    <div class="entry">
+      <p class="when">B.Sc.</p>
+      <div><h4>Wastewater Treatment</h4><p class="org">Final-year thesis · Civil Engineering, University of Asia Pacific</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="notes">
+  <h2><span>03</span> Notes</h2>
+  <div>
+    <p>Occasional writing on research questions and ideas.</p>
+    {% for post in site.posts %}
+    <div class="entry">
+      <p class="when"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time></p>
+      <div><h4><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h4><p>{{ post.excerpt | strip_html | truncate: 180 }}</p></div>
+    </div>
+    {% else %}
+    <p class="empty">No notes published yet.</p>
+    {% endfor %}
+  </div>
+</section>
+
+<section id="experience">
+  <h2><span>04</span> Experience</h2>
+  <div>
+    <div class="entry">
+      <p class="when">Jul – Oct 2025</p>
+      <div>
+        <h4>Sales &amp; Technical Executive, Construction Chemicals</h4>
+        <p class="org">Evergreen Hi-Tech (authorised Sika distributor) · Dhaka</p>
+        <ul>
+          <li>Gave on-site technical support and training to 25+ site engineers and contractors on waterproofing, epoxy and repair systems.</li>
+          <li>Mapped market demand for eco-conscious construction chemicals through client conversations.</li>
+          <li>Onboarded 10+ contractor and site-owner accounts and coordinated technical documentation with global and local Sika teams.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="entry">
+      <p class="when">Oct 2024 – Mar 2025</p>
+      <div>
+        <h4>Junior Structural Engineer</h4>
+        <p class="org">Advance Engineering Consultancy &amp; Limited · Dhaka</p>
+        <ul>
+          <li>Modelled and validated structural designs for 10+ residential buildings in ETABS, compliant with BNBC on first submission.</li>
+          <li>Contributed to the structural design of a hospital, reviewing load paths and flagging 15+ design risk points before construction documentation.</li>
+          <li>Delivered the structural design report for an RSC (RMG Sustainability Council) compliant industrial building two weeks early.</li>
+          <li>Optimised column and beam sizes, cutting an estimated 8% of rebar tonnage without compromising safety factors.</li>
+          <li>Prepared rebar estimates and BOQs for 20+ project elements.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <h2><span>05</span> Education</h2>
+  <div>
+    <div class="entry"><p class="when">Weekend programme</p><div><h4>M.Sc. in Environmental Sciences</h4><p class="org">Jahangirnagar University</p></div></div>
+    <div class="entry"><p class="when">2024</p><div><h4>B.Sc. in Civil Engineering</h4><p class="org">University of Asia Pacific</p></div></div>
+    <div class="entry"><p class="when">2019</p><div><h4>Higher Secondary Certificate</h4><p class="org">Government Science College</p></div></div>
+    <div class="entry"><p class="when">2017</p><div><h4>Secondary School Certificate</h4><p class="org">Government Laboratory High School</p></div></div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2><span>06</span> Methods &amp; tools</h2>
+  <div>
+    <dl class="spec">
+      <div><dt>Structural design</dt><dd>ETABS, STAAD.Pro (steel structures), AutoCAD 2D</dd></div>
+      <div><dt>Estimation</dt><dd>Rebar and quantity estimation for columns, beams and slabs; BOQ preparation through tender stage</dd></div>
+      <div><dt>Spatial analysis</dt><dd>QGIS, for course-level environmental and site projects</dd></div>
+      <div><dt>Reporting</dt><dd>Excel (custom formulas), Word, PowerPoint</dd></div>
+      <div><dt>Languages</dt><dd>Bangla (native), English (proficient)</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="activities">
+  <h2><span>07</span> Activities</h2>
+  <div>
+    <ul>
+      <li>1st place, Story Writing Competition, UAP CE Cultural Club “Chinho”, Fall 2021 and 2022.</li>
+      <li>Vice-President, English Language Club, Government Science College.</li>
+      <li>Member-in-Charge, English Club of the Laboratorians.</li>
+      <li>Volunteer, Youth: charity events at an old-age home and community day events.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="contact">
+  <h2><span>08</span> Contact</h2>
+  <div>
+    <p class="lead"><a href="mailto:asaduzzaman.apm@gmail.com">asaduzzaman.apm@gmail.com</a></p>
+    <p>For research enquiries, academic opportunities and engineering work. References available on request.</p>
+  </div>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mohammad Asaduzzaman Parvez",
+  "alternateName": "Mishal",
+  "url": "https://asaduzzaman.sch.ac/",
+  "email": "mailto:asaduzzaman.apm@gmail.com",
+  "jobTitle": "Civil Engineer",
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Asia Pacific" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Dhaka", "addressCountry": "BD" }
+}
+</script>
