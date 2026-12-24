@@ -2,11 +2,14 @@ title: Mohammad Asaduzzaman Parvez
 description: Civil engineer in Dhaka working on structural design, sustainable construction materials and environmental engineering.
 url: https://asaduzzaman.sch.ac
 timezone: Asia/Dhaka
-permalink: /notes/:title/
+collections:
+  ideas:
+    output: true
+    permalink: /ideas/:name/
 plugins:
   - jekyll-sitemap
 exclude:
   - README.md
 defaults:
-  - scope: { path: "", type: posts }
-    values: { layout: note }
+  - scope: { path: "", type: ideas }
+    values: { layout: idea }

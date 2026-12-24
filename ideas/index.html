@@ -1,0 +1,16 @@
+---
+layout: default
+title: Ideas
+---
+<div class="page">
+  <h1>Ideas</h1>
+  {% assign ideas = site.ideas | sort: "title" %}
+  {% if ideas.size > 0 %}
+  <ul class="names">
+    {% for idea in ideas %}<li><a href="{{ idea.url | relative_url }}">{{ idea.title }}</a></li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="empty">No ideas published yet.</p>
+  {% endif %}
+</div>

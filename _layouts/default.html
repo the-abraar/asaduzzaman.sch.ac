@@ -12,7 +12,7 @@
 <meta property="og:title" content="{{ title | escape }}">
 <meta property="og:description" content="{{ description | escape }}">
 <meta property="og:url" content="{{ page.url | replace: 'index.html', '' | absolute_url }}">
-<meta property="og:type" content="{% if page.layout == 'note' %}article{% else %}website{% endif %}">
+<meta property="og:type" content="{% if page.layout == 'idea' %}article{% else %}website{% endif %}">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#e9e7e2">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316191c'/%3E%3Cpath d='M7 7h18v4h-7v10h7v4H7v-4h7V11H7z' fill='%23e9e7e2'/%3E%3C/svg%3E">
@@ -28,7 +28,7 @@
   <a class="mark" href="{{ '/' | relative_url }}">M. A. Parvez</a>
   <nav aria-label="Sections">
     <a href="{{ '/' | relative_url }}#research">Research</a>
-    <a href="{{ '/' | relative_url }}#notes">Notes</a>
+    <a href="{{ '/ideas/' | relative_url }}"{% if page.url contains '/ideas/' %} aria-current="page"{% endif %}>Ideas</a>
     <a href="{{ '/' | relative_url }}#experience">Experience</a>
     <a href="{{ '/' | relative_url }}#education">Education</a>
     <a href="{{ '/' | relative_url }}#contact">Contact</a>

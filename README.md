@@ -2,10 +2,10 @@
 
 Site of Engr. Mohammad Asaduzzaman Parvez (Mishal). Static, built by GitHub Pages (Jekyll). A push to `main` publishes.
 
-## Publish a note
+## Publish an idea
 
-Copy `_drafts/note-template.md` to `_posts/YYYY-MM-DD-short-title.md`, edit, commit and push.
-It can be done on github.com. A future date stays hidden until the site is rebuilt after it.
+Copy `_ideas/_template.md` to `_ideas/short-name.md`, set the title, write, commit and push.
+It can be done on github.com. The Ideas page lists the titles; each opens its own page.
 
 ## Edit the profile
 
@@ -14,4 +14,4 @@ Do not add referees' contact details to this public repo.
 
 ## Preview
 
-`jekyll serve --drafts`
+`jekyll serve`

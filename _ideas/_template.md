@@ -1,9 +1,9 @@
 ---
-title: Title of the note
+title: Name of the idea
 description: One sentence shown to search engines and link previews.
 ---
 
-The first paragraph is the summary shown on the home page.
+Write the idea here.
 
 ## A heading
 
