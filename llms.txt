@@ -2,9 +2,10 @@
 
 > Civil engineer in Dhaka, Bangladesh: structural design, sustainable construction materials, environmental engineering.
 
-Site: https://asaduzzaman.sch.ac/
-Email: asaduzzaman.apm@gmail.com
-Ideas: https://asaduzzaman.sch.ac/ideas/
+## Links
+- [Website](https://asaduzzaman.sch.ac/)
+- [Ideas](https://asaduzzaman.sch.ac/ideas/)
+- [Email](mailto:asaduzzaman.apm@gmail.com)
 
 ## Research
 - B.Sc. final-year thesis: Wastewater Treatment.
