@@ -12,6 +12,10 @@ It can be done on github.com. The Ideas page lists the titles; each opens its ow
 Everything is in `index.html`. Keep `llms.txt` in step when a fact changes.
 Do not add referees' contact details to this public repo.
 
+## Research page
+
+`research/landfill-leachate.html`. Its numbers and charts come from `_data/leachate.yml` (from the thesis tables), so change figures there and keep `llms.txt` in step. The few figures written in sentences need the same change.
+
 ## Preview
 
 `jekyll serve`

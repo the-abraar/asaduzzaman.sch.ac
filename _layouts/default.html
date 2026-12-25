@@ -24,6 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&amp;display=swap">
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+{% if page.css %}<link rel="stylesheet" href="{{ page.css | relative_url }}">{% endif %}
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -31,7 +32,7 @@
 <header class="bar">
   <a class="mark" href="{{ '/' | relative_url }}">M. A. Parvez</a>
   <nav aria-label="Sections">
-    <a href="{{ '/' | relative_url }}#research">Research</a>
+    <a href="{{ '/' | relative_url }}#research"{% if page.url contains '/research/' %} aria-current="page"{% endif %}>Research</a>
     <a href="{{ '/ideas/' | relative_url }}"{% if page.url contains '/ideas/' %} aria-current="page"{% endif %}>Ideas</a>
     <a href="{{ '/' | relative_url }}#experience">Experience</a>
     <a href="{{ '/' | relative_url }}#education">Education</a>

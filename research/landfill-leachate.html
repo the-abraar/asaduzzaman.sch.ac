@@ -1,0 +1,299 @@
+---
+layout: default
+title: Cleaning landfill leachate with a planted wetland
+description: A rooftop pilot wetland with buried electrodes cut organic pollution in Dhaka landfill leachate by 88% and produced a small voltage. Diagrams and results.
+permalink: /research/landfill-leachate/
+css: /assets/research.css
+---
+{%- assign d = site.data.leachate -%}
+
+<section class="hero">
+  <div class="id">
+    <p class="label">B.Sc. thesis · Civil Engineering · University of Asia Pacific</p>
+    <h1>A planted wetland that cleans landfill leachate, and makes a little electricity</h1>
+    <p class="lead">Leachate is the dark liquid that drains out of a garbage dump. We ran it through two small compartments filled with stone dust, buried mesh-and-coal electrodes and a flowering plant, on a university rooftop in Dhaka, for 14 weeks.</p>
+    <p class="org">Thesis: <cite>Electrode-integrated surface flow wetland to treat landfill leachate</cite>, Fall 2023. By Md. Sahriar Bijoy, Tahsin Ahmed and Asaduzzaman Parvez. Supervised by Prof. Dr. Tanveer Ferdous Saeed.</p>
+  </div>
+</section>
+
+<section class="wide" id="result">
+  <h2><span>01</span> What came out</h2>
+  <div>
+    <p class="lead">Out of every 100 parts of pollution that went in, this is how many were still there coming out.</p>
+    <ul class="waffles">
+      {% for p in d.params limit: 4 %}
+      {%- assign removed = p.r2 | round -%}
+      {%- assign left = 100 | minus: removed -%}
+      <li>
+        <div class="waffle" aria-hidden="true">{% for i in (1..100) %}<i{% if i <= left %} class="on"{% endif %}></i>{% endfor %}</div>
+        <p class="big">{{ removed }}%<span> removed</span></p>
+        <h3>{{ p.name }} <small>{{ p.code }}</small></h3>
+        <p class="org">{{ p.p2[0] }} → {{ p.p2[2] }} {{ p.unit }}</p>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="note"><span class="key on"></span> still in the water <span class="key"></span> removed. Averages of the weekly samples with an 8-hour contact time, the better of the two settings for these four.</p>
+  </div>
+</section>
+
+<section id="problem">
+  <h2><span>02</span> The problem</h2>
+  <div>
+    <p class="lead">Rain soaks through a landfill and comes out carrying organic waste, ammonia, solids and bacteria.</p>
+    <p>If it is not treated it can reach groundwater, rivers, soil and crops. The leachate in this study came from the Amin Bazar waste disposal area in Dhaka. It arrived with a chemical oxygen demand of 1,400 to 2,000 mg/L and more than 14,000 <i>E. coli</i> per 100 mL.</p>
+    <figure>
+      <img src="{{ '/assets/leachate/tanks.jpg' | relative_url }}" width="862" height="484" loading="lazy" alt="Two rectangular tanks on a rooftop, planted with tall green Canna indica, with feed tubes and thin red wires running into them.">
+      <figcaption>The planted tanks on the university rooftop</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="wide" id="how">
+  <h2><span>03</span> How it works</h2>
+  <div>
+    <figure class="drawing">
+      <svg viewBox="0 0 640 400" role="img" aria-labelledby="dwg-title">
+        <title id="dwg-title">Side view of the wetland: leachate is pumped into the first compartment, rises over a baffle into the planted compartment and leaves at the far side. A wire joins a buried electrode in the first compartment to one in the second, through a resistor and meter.</title>
+        <defs>
+          <linearGradient id="murk" gradientUnits="userSpaceOnUse" x1="50" x2="550" y1="0" y2="0">
+            <stop offset="0" stop-color="#5b4a2c"/><stop offset=".5" stop-color="#8d8a62"/><stop offset="1" stop-color="#a9cbd6"/>
+          </linearGradient>
+          <pattern id="gravel" width="14" height="10" patternUnits="userSpaceOnUse">
+            <rect width="14" height="10" fill="#b9b2a4"/>
+            <path d="M2 3h4v3H2zM9 1h3v3H9zM8 7h4v2H8z" fill="#7f776a"/>
+          </pattern>
+          <pattern id="mesh" width="6" height="6" patternUnits="userSpaceOnUse">
+            <rect width="6" height="6" fill="#2b2f33"/>
+            <path d="M0 6L6 0M0 0L6 6" stroke="#d8dadc" stroke-width="1"/>
+          </pattern>
+        </defs>
+
+        <!-- water -->
+        <path d="M50 190H300V182H312V190H550V340H312V194H300V340H50Z" fill="url(#murk)" opacity=".85"/>
+        <!-- stone dust -->
+        <path d="M50 300H300V340H50zM312 300H550V340H312z" fill="url(#gravel)"/>
+        <!-- tank and baffle -->
+        <path d="M45 130V345H555V130" fill="none" stroke="#5a2a22" stroke-width="10"/>
+        <rect x="300" y="196" width="12" height="144" fill="#5a2a22"/>
+
+        <!-- plants -->
+        <g fill="#4f7a3a" stroke="#35552a" stroke-width="1">
+          <g id="canna">
+            <path d="M370 302C368 250 368 200 370 140" fill="none" stroke-width="4"/>
+            <path d="M370 265C345 250 330 222 332 196C355 210 370 232 370 265ZM370 232C395 218 408 190 406 160C385 176 370 200 370 232ZM370 188C352 175 345 152 348 130C364 142 372 164 370 188Z"/>
+            <circle cx="370" cy="134" r="7" fill="#d9a21b" stroke="#94380f"/>
+          </g>
+          <use href="#canna" x="70" y="0"/>
+          <use href="#canna" x="135" y="0"/>
+        </g>
+
+        <!-- electrodes -->
+        <rect x="120" y="312" width="140" height="14" fill="url(#mesh)"/>
+        <rect x="518" y="200" width="14" height="96" fill="url(#mesh)"/>
+
+        <!-- tank and pump feed -->
+        <rect x="200" y="14" width="150" height="50" rx="6" fill="#5b4a2c"/>
+        <text x="275" y="45" text-anchor="middle" fill="#fff" font-size="18">leachate</text>
+        <circle cx="120" cy="39" r="20" fill="#2b2f33"/>
+        <path d="M113 28L133 39L113 50Z" fill="#e9e7e2"/>
+        <path d="M200 39H140M100 39H68V318H105" fill="none" stroke="#5b4a2c" stroke-width="7"/>
+
+        <!-- flow -->
+        <g class="flow" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round">
+          <path d="M200 39H140M100 39H68V318H105"/>
+          <path d="M110 290C120 225 190 210 250 200S300 172 318 190S330 260 360 270S460 285 505 250L550 215"/>
+        </g>
+        <!-- outlet -->
+        <path d="M550 215H625" fill="none" stroke="#6d9fb0" stroke-width="9"/>
+        <path class="flow" d="M555 215H625" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+
+        <!-- circuit -->
+        <path d="M180 312V100H578V248H532" fill="none" stroke="#94380f" stroke-width="2.5"/>
+        <path class="flow electrons" d="M180 312V100H578V248H532" fill="none" stroke="#f3b33d" stroke-width="4" stroke-linecap="round"/>
+        <rect x="392" y="88" width="66" height="24" fill="#e9e7e2" stroke="#16191c" stroke-width="2"/>
+        <text x="425" y="106" text-anchor="middle" font-size="18">R</text>
+        <circle cx="520" cy="100" r="22" fill="#e9e7e2" stroke="#16191c" stroke-width="2"/>
+        <text x="520" y="107" text-anchor="middle" font-size="20" font-weight="600">V</text>
+
+        <!-- dimension line -->
+        <path d="M45 372H555M45 362v20M555 362v20M306 364v16" fill="none" stroke="#4d565e" stroke-width="1.5"/>
+        <text x="175" y="394" text-anchor="middle" font-size="18" fill="#4d565e">0.61 m</text>
+        <text x="430" y="394" text-anchor="middle" font-size="18" fill="#4d565e">0.61 m</text>
+
+        <!-- step numbers, matching the list below -->
+        <g class="pins" font-size="22" font-weight="600" text-anchor="middle">
+          <circle cx="68" cy="122" r="17"/><text x="68" y="122" dy=".35em">1</text>
+          <circle cx="225" cy="265" r="17"/><text x="225" y="265" dy=".35em">2</text>
+          <circle cx="306" cy="150" r="17"/><text x="306" y="150" dy=".35em">3</text>
+          <circle cx="475" cy="180" r="17"/><text x="475" y="180" dy=".35em">4</text>
+          <circle cx="260" cy="100" r="17"/><text x="260" y="100" dy=".35em">5</text>
+          <circle cx="610" cy="182" r="17"/><text x="610" y="182" dy=".35em">6</text>
+        </g>
+      </svg>
+      <figcaption>Side view, not to scale. Colours and movement are illustrative. Redrawn from the thesis, Figure 3.3.</figcaption>
+    </figure>
+    <ol class="steps">
+      <li><b>Dosing.</b> A timed pump feeds 20 L of leachate at a time into the bottom of the first compartment.</li>
+      <li><b>Anode compartment.</b> Solids settle into the stone dust. Bacteria on the buried mesh eat organic matter and pass electrons to the metal.</li>
+      <li><b>Baffle.</b> The water rises and spills over the wall, which slows it and spreads it out.</li>
+      <li><b>Planted compartment.</b> <i>Canna indica</i> and its roots give more bacteria a home, take up nutrients and add some oxygen.</li>
+      <li><b>Circuit.</b> The electrons travel along a wire, through a resistor, to the second mesh. A multimeter reads the voltage.</li>
+      <li><b>Outlet.</b> Treated water leaves, and is sampled every week.</li>
+    </ol>
+    <div class="pair">
+      <figure>
+        <img src="{{ '/assets/leachate/electrode.jpg' | relative_url }}" width="795" height="482" loading="lazy" alt="A square sheet of fine metal mesh over a black layer, lying on concrete.">
+        <figcaption>Electrode: steel mesh with coal, 24 × 30 inches</figcaption>
+      </figure>
+      <figure>
+        <img src="{{ '/assets/leachate/stone-dust.jpg' | relative_url }}" width="422" height="316" loading="lazy" alt="Close view of small grey and brown stone chips.">
+        <figcaption>Filter bed: stone dust, 0.3 to 2.83 mm</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="wide" id="journey">
+  <h2><span>04</span> Follow the water</h2>
+  <div class="viz">
+    <p class="lead">What was in the water going in, halfway through, and coming out.</p>
+    <fieldset class="switch">
+      <legend>Contact time: how long each dose stays in</legend>
+      <label><input type="radio" name="contact" id="ct4"> 4 hours <small>120 L a day</small></label>
+      <label><input type="radio" name="contact" id="ct8" checked> 8 hours <small>60 L a day</small></label>
+    </fieldset>
+    <ul class="journey">
+      {% for p in d.params %}
+      <li>
+        <h3>{{ p.name }} <small>{{ p.code }} · {{ p.unit }}</small></h3>
+        <p class="change">{% assign r = p.r1 | round %}<span class="p1">{% if r < 0 %}up {{ r | abs }}%{% else %}down {{ r }}%{% endif %}</span>{% assign r = p.r2 | round %}<span class="p2">{% if r < 0 %}up {{ r | abs }}%{% else %}down {{ r }}%{% endif %}</span></p>
+        {%- assign m1 = p.p1[0] | at_least: p.p1[1] | at_least: p.p1[2] -%}
+        {%- assign m2 = p.p2[0] | at_least: p.p2[1] | at_least: p.p2[2] -%}
+        <dl>
+          {% for stage in (0..2) %}
+          <div>
+            <dt>{% case stage %}{% when 0 %}In{% when 1 %}Halfway{% else %}Out{% endcase %}</dt>
+            <dd><i style="--a:{{ p.p1[stage] | times: 100.0 | divided_by: m1 | round: 1 }}%;--b:{{ p.p2[stage] | times: 100.0 | divided_by: m2 | round: 1 }}%"></i></dd>
+            <dd class="val"><span class="p1">{{ p.p1[stage] | round: 1 }}</span><span class="p2">{{ p.p2[stage] | round: 1 }}</span></dd>
+          </div>
+          {% endfor %}
+        </dl>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="note">Each pollutant has its own scale. “Halfway” is the sample taken after the first compartment.</p>
+  </div>
+</section>
+
+<section class="wide" id="compare">
+  <h2><span>05</span> 4 hours or 8?</h2>
+  <div>
+    <p class="lead">Longer contact did clearly better on organic pollution, solids and nitrate. Shorter contact treated twice as much water, and did better on phosphorus, <i>E. coli</i> and nitrite.</p>
+    <p class="legend"><span><i class="s1"></i> 4 hours</span><span><i class="s2"></i> 8 hours</span></p>
+    <ul class="compare">
+      {% for p in d.params %}
+      <li>
+        <span class="name">{{ p.name }}</span>
+        <span class="bars">
+          {%- assign w = p.r1 | abs | divided_by: 1.1 | round: 2 -%}
+          <span class="row"><span class="track"><i class="s1{% if p.r1 < 0 %} neg{% endif %}" style="--w:{{ w }}%"></i></span><b>{{ p.r1 | round }}%<span class="sr"> removed with 4 hours</span></b></span>
+          {%- assign w = p.r2 | abs | divided_by: 1.1 | round: 2 -%}
+          <span class="row"><span class="track"><i class="s2{% if p.r2 < 0 %} neg{% endif %}" style="--w:{{ w }}%"></i></span><b>{{ p.r2 | round }}%<span class="sr"> removed with 8 hours</span></b></span>
+        </span>
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="note">Share removed between inlet and outlet. A bar to the left of the line means more came out than went in. The two periods ran one after the other and the leachate differed in strength, so compare them with care.</p>
+  </div>
+</section>
+
+<section class="wide" id="power">
+  <h2><span>06</span> The electricity</h2>
+  <div>
+    <p class="lead">While it cleaned, the wetland held a steady 49 to 59 millivolts through a full day.</p>
+    <p class="legend"><span><i class="s1"></i> 4 hours</span><span><i class="s2"></i> 8 hours</span></p>
+    <div class="line" role="img" aria-label="Voltage over one day. With 4-hour contact it stayed between 51 and 59 millivolts, with 8-hour contact between 49 and 55.">
+      <div class="y" aria-hidden="true"><span style="top:0">70 mV</span><span style="top:28.57%">50</span><span style="top:57.14%">30</span><span style="top:85.71%">10</span></div>
+      <div class="plot">
+        <svg viewBox="0 0 1450 70" preserveAspectRatio="none" aria-hidden="true">
+          <path class="grid" d="M0 0H1450M0 20H1450M0 40H1450M0 60H1450"/>
+          <path class="axis" d="M0 70H1450"/>
+          <polyline class="s1" points="{% for v in d.voltage %}{{ v.t }},{{ 70 | minus: v.p1 }} {% endfor %}"/>
+          <polyline class="s2" points="{% for v in d.voltage %}{{ v.t }},{{ 70 | minus: v.p2 }} {% endfor %}"/>
+        </svg>
+        {% for v in d.voltage %}
+        {%- assign x = v.t | times: 100.0 | divided_by: 1450 | round: 2 -%}
+        <span class="dot s1" style="left:{{ x }}%;top:{{ 70 | minus: v.p1 | times: 100.0 | divided_by: 70 | round: 2 }}%" title="4 hours, {{ v.t }} min after dosing: {{ v.p1 }} mV"></span>
+        <span class="dot s2" style="left:{{ x }}%;top:{{ 70 | minus: v.p2 | times: 100.0 | divided_by: 70 | round: 2 }}%" title="8 hours, {{ v.t }} min after dosing: {{ v.p2 }} mV"></span>
+        {% endfor %}
+      </div>
+      <div class="x" aria-hidden="true"><span style="left:0">0 h</span><span style="left:24.83%">6 h</span><span style="left:49.66%">12 h</span><span style="left:74.48%">18 h</span><span style="left:99.31%">24 h</span></div>
+    </div>
+
+    <h3 class="sub">How small is that?</h3>
+    <dl class="scale">
+      <div><dt>One AA battery</dt><dd><i style="--w:100%"></i></dd><dd>1,500 mV</dd></div>
+      <div><dt>This wetland</dt><dd><i class="us" style="--w:3.7%"></i></dd><dd>≈ 55 mV</dd></div>
+    </dl>
+    <p>It will not light a house. What it shows is that bacteria cleaning the water can push a measurable current through a wire, with no power source added to the electrodes.</p>
+    <details>
+      <summary>All voltage readings</summary>
+      <div class="scroll">
+        <table>
+          <caption>Millivolts by minutes after dosing.</caption>
+          <thead><tr><th scope="col">Minutes</th><th scope="col">4-hour contact</th><th scope="col">8-hour contact</th></tr></thead>
+          <tbody>
+            {% for v in d.voltage %}<tr><th scope="row">{{ v.t }}</th><td>{{ v.p1 }}</td><td>{{ v.p2 }}</td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </div>
+</section>
+
+<section id="why">
+  <h2><span>07</span> Why it matters</h2>
+  <div>
+    <ul class="why">
+      <li><b>Cleaner water.</b> With 8 hours of contact, most of the organic pollution and suspended solids stayed behind.</li>
+      <li><b>Ordinary materials.</b> Stone dust, steel mesh, coal and a garden plant from a local nursery.</li>
+      <li><b>Little machinery.</b> A small timed pump does the feeding. There is no aeration blower.</li>
+      <li><b>Tested on the real thing.</b> Actual Amin Bazar leachate, outdoors in Dhaka's weather.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="limits">
+  <h2><span>08</span> What it does not do yet</h2>
+  <div>
+    <ul>
+      <li>The outflow is not clean water. COD was still 441 to 590 mg/L and <i>E. coli</i> was still present, so further treatment is needed.</li>
+      <li>Only about a quarter of the ammonia was removed, and nitrite rose slightly with 8-hour contact.</li>
+      <li>The results come from one small unit over 14 weeks. The study did not compare it with a unit without electrodes or plants, so it cannot say how much each part contributed.</li>
+      <li>Cost was not compared with conventional treatment. That is a suggested next study.</li>
+    </ul>
+    <details>
+      <summary>All measured values</summary>
+      <div class="scroll">
+        <table>
+          <caption>Averages of the weekly samples. In → after compartment 1 → out, with share removed.</caption>
+          <thead><tr><th scope="col">Measure</th><th scope="col">4-hour contact</th><th scope="col">Removed</th><th scope="col">8-hour contact</th><th scope="col">Removed</th></tr></thead>
+          <tbody>
+            {% for p in d.params %}
+            <tr><th scope="row">{{ p.code }} <small>{{ p.unit }}</small></th><td>{{ p.p1 | join: " → " }}</td><td>{{ p.r1 }}%</td><td>{{ p.p2 | join: " → " }}</td><td>{{ p.r2 }}%</td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    </details>
+  </div>
+</section>
+
+<section id="ask">
+  <h2><span>09</span> Questions</h2>
+  <div>
+    <p class="lead"><a href="mailto:asaduzzaman.apm@gmail.com?subject=Your%20wetland%20thesis">Ask about this study</a></p>
+    <p><a href="{{ '/' | relative_url }}">← Back to profile</a></p>
+  </div>
+</section>

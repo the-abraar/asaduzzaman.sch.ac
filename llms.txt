@@ -4,11 +4,14 @@
 
 ## Links
 - [Website](https://asaduzzaman.sch.ac/)
+- [Research: landfill leachate wetland](https://asaduzzaman.sch.ac/research/landfill-leachate/)
 - [Ideas](https://asaduzzaman.sch.ac/ideas/)
 - [Email](mailto:asaduzzaman.apm@gmail.com)
 
 ## Research
-- B.Sc. final-year thesis: Wastewater Treatment.
+- B.Sc. final-year team thesis: Electrode-Integrated Surface Flow Wetland to Treat Landfill Leachate. Authors: Md. Sahriar Bijoy, Tahsin Ahmed, Asaduzzaman Parvez. Supervisor: Prof. Dr. Tanveer Ferdous Saeed.
+- Rooftop pilot, 14 weeks, Amin Bazar landfill leachate. With 8-hour contact: BOD5 removed 88%, suspended solids 86%, nitrate 73%, COD 71%. Ammonia only 28%; the outflow still needs further treatment.
+- Voltage held between about 49 and 59 mV over a day.
 
 ## Experience
 - Sales & Technical Executive, Construction Chemicals, Evergreen Hi-Tech (authorised Sika distributor), Jul to Oct 2025.
