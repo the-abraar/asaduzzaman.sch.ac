@@ -82,6 +82,9 @@ main ul.names{list-style:none;padding:0;border-top:1px solid var(--ink)}
 .prose h2,.prose h3{font:600 1.2rem/1.35 var(--sans);text-transform:none;letter-spacing:0;margin-top:1.8em}
 .prose img{max-width:100%;height:auto}
 .prose svg{display:block;width:100%;max-width:22rem;height:auto;margin:0 auto}
+.story figure{border:1px solid var(--rule);padding:16px;margin:0 0 20px}
+.prose .story svg{max-width:28rem}
+.story+.more a{font:600 1.15rem var(--sans)}
 .prose pre,.prose table{display:block;overflow-x:auto}
 .prose table{border-collapse:collapse;background:linear-gradient(90deg,var(--paper) 50%,transparent) 0/32px 100% no-repeat local,linear-gradient(270deg,var(--paper) 50%,transparent) 100%/32px 100% no-repeat local,linear-gradient(90deg,#16191c33,transparent) 0/14px 100% no-repeat,linear-gradient(270deg,#16191c33,transparent) 100%/14px 100% no-repeat}
 .prose pre{font:400 .85rem/1.6 var(--mono);border:1px solid var(--rule);padding:14px}
