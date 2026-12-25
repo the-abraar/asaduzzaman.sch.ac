@@ -117,6 +117,21 @@ table{border-collapse:collapse;font:400 .8rem/1.5 var(--mono);white-space:nowrap
 caption{text-align:left;color:var(--steel);padding-bottom:8px;white-space:normal}
 th,td{border:1px solid var(--rule);padding:6px 10px;text-align:left}
 
+.still{display:inline-flex;align-items:center;gap:8px;min-height:44px;font:500 .8rem var(--mono);cursor:pointer}
+.still input{accent-color:var(--oxide)}
+.drawing:has(#still:checked) .flow{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.still{display:none}}
+
+/* High-contrast modes drop backgrounds; redraw the marks in system colours. */
+@media (forced-colors:active){
+  .waffle i,.key,.journey i,.compare i,.legend i,.scale i,.dot{forced-color-adjust:none;border:1px solid CanvasText}
+  .waffle i,.key{background:Canvas!important}
+  .waffle i.on,.key.on,.journey i,.compare i.s2,.legend i.s2,.scale i,.dot.s2{background:CanvasText!important}
+  .compare i.s1,.legend i.s1,.dot.s1{background:Canvas!important;border-width:2px}
+  .plot polyline{stroke:CanvasText!important}
+  .plot polyline.s1{stroke-dasharray:6 4}
+  .drawing svg{forced-color-adjust:none;background:var(--paper)}
+}
 @media (max-width:760px){
   main ul.waffles{grid-template-columns:repeat(2,minmax(0,1fr))}
   main ul.journey{grid-template-columns:minmax(0,1fr)}
@@ -131,6 +146,6 @@ th,td{border:1px solid var(--rule);padding:6px 10px;text-align:left}
   .scale dt{grid-column:1/-1}
 }
 @media print{
-  .switch{display:none}
+  .switch,.still{display:none}
   .journey i,.compare i,.waffle i,.scale i{print-color-adjust:exact;-webkit-print-color-adjust:exact}
 }

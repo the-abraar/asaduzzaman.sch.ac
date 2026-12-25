@@ -31,12 +31,13 @@ layout: default
       <div>
         <h4>Electrode-integrated surface flow wetland to treat landfill leachate</h4>
         <p class="org">Final-year team thesis · Civil Engineering, University of Asia Pacific</p>
-        <p>A small planted wetland with buried electrodes cleaned real leachate from Dhaka's Amin Bazar landfill, and produced a little electricity while doing it.</p>
+        <p>A small planted wetland with electrodes partly cleaned real leachate from Dhaka's Amin Bazar landfill, and produced a little electricity while doing it.</p>
         <dl class="stats">
           {% for p in site.data.leachate.params limit: 4 %}
           <div><dt>{{ p.name }}</dt><dd>{{ p.r2 | round }}%<small> removed</small></dd></div>
           {% endfor %}
         </dl>
+        <p class="org">Share removed in the weeks with doses 8 hours apart.</p>
         <p class="more"><a href="{{ '/research/landfill-leachate/' | relative_url }}">See how it works, with diagrams and results →</a></p>
       </div>
     </div>

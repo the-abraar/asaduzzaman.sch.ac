@@ -1,7 +1,9 @@
 ---
 layout: default
-title: Cleaning landfill leachate with a planted wetland
-description: A rooftop pilot wetland with buried electrodes cut organic pollution in Dhaka landfill leachate by 88% and produced a small voltage. Diagrams and results.
+title: Treating landfill leachate with a planted wetland
+image: /assets/leachate/share.jpg
+image_alt: Planted tanks of the pilot wetland on a rooftop in Dhaka
+description: A rooftop pilot wetland with electrodes cut BOD in Dhaka landfill leachate by 88% (COD by 71%) and produced a small voltage. Diagrams and results.
 permalink: /research/landfill-leachate/
 css: /assets/research.css
 ---
@@ -10,8 +12,8 @@ css: /assets/research.css
 <section class="hero">
   <div class="id">
     <p class="label">B.Sc. thesis · Civil Engineering · University of Asia Pacific</p>
-    <h1>A planted wetland that cleans landfill leachate, and makes a little electricity</h1>
-    <p class="lead">Leachate is the dark liquid that drains out of a garbage dump. We ran it through two small compartments filled with stone dust, buried mesh-and-coal electrodes and a flowering plant, on a university rooftop in Dhaka, for 14 weeks.</p>
+    <h1>A planted wetland that partly cleans landfill leachate, and makes a little electricity</h1>
+    <p class="lead">Leachate is the dark liquid that drains out of a garbage dump. We ran it through two small open compartments with a bed of stone dust, mesh-and-coal electrodes and a flowering plant, on a university rooftop in Dhaka, for 14 weeks.</p>
     <p class="org">Thesis: <cite>Electrode-integrated surface flow wetland to treat landfill leachate</cite>, Fall 2023. By Md. Sahriar Bijoy, Tahsin Ahmed and Asaduzzaman Parvez. Supervised by Prof. Dr. Tanveer Ferdous Saeed.</p>
   </div>
 </section>
@@ -32,7 +34,7 @@ css: /assets/research.css
       </li>
       {% endfor %}
     </ul>
-    <p class="note"><span class="key on"></span> still in the water <span class="key"></span> removed. Averages of the weekly samples with an 8-hour contact time, the better of the two settings for these four.</p>
+    <p class="note"><span class="key on"></span> still in the water <span class="key"></span> removed. Averages of the weekly samples with doses 8 hours apart, the better of the two settings for these four.</p>
   </div>
 </section>
 
@@ -40,10 +42,10 @@ css: /assets/research.css
   <h2><span>02</span> The problem</h2>
   <div>
     <p class="lead">Rain soaks through a landfill and comes out carrying organic waste, ammonia, solids and bacteria.</p>
-    <p>If it is not treated it can reach groundwater, rivers, soil and crops. The leachate in this study came from the Amin Bazar waste disposal area in Dhaka. It arrived with a chemical oxygen demand of 1,400 to 2,000 mg/L and more than 14,000 <i>E. coli</i> per 100 mL.</p>
+    <p>If it is not treated it can reach groundwater, rivers, soil and crops. The leachate in this study came from the Amin Bazar waste disposal area in Dhaka. On average it arrived with a chemical oxygen demand of 1,400 to 2,000 mg/L and more than 14,000 <i>E. coli</i> per 100 mL.</p>
     <figure>
-      <img src="{{ '/assets/leachate/tanks.jpg' | relative_url }}" width="862" height="484" loading="lazy" alt="Two rectangular tanks on a rooftop, planted with tall green Canna indica, with feed tubes and thin red wires running into them.">
-      <figcaption>The planted tanks on the university rooftop</figcaption>
+      <img src="{{ '/assets/leachate/tanks.webp' | relative_url }}" width="862" height="484" loading="lazy" alt="Two rectangular tanks on a rooftop, planted with tall green Canna indica, with feed tubes and thin red wires running into them.">
+      <figcaption>Tanks on the university rooftop. The results here are for one unit.</figcaption>
     </figure>
   </div>
 </section>
@@ -53,7 +55,7 @@ css: /assets/research.css
   <div>
     <figure class="drawing">
       <svg viewBox="0 0 640 400" role="img" aria-labelledby="dwg-title">
-        <title id="dwg-title">Side view of the wetland: leachate is pumped into the first compartment, rises over a baffle into the planted compartment and leaves at the far side. A wire joins a buried electrode in the first compartment to one in the second, through a resistor and meter.</title>
+        <title id="dwg-title">Side view of the wetland: leachate is pumped into the first compartment, rises over a baffle into the planted compartment and leaves at the far side. A wire joins a buried electrode in the first compartment to one in the second, through a resistor, with a voltmeter across it.</title>
         <defs>
           <linearGradient id="murk" gradientUnits="userSpaceOnUse" x1="50" x2="550" y1="0" y2="0">
             <stop offset="0" stop-color="#5b4a2c"/><stop offset=".5" stop-color="#8d8a62"/><stop offset="1" stop-color="#a9cbd6"/>
@@ -101,19 +103,21 @@ css: /assets/research.css
         <!-- flow -->
         <g class="flow" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round">
           <path d="M200 39H140M100 39H68V318H105"/>
-          <path d="M110 290C120 225 190 210 250 200S300 172 318 190S330 260 360 270S460 285 505 250L550 215"/>
+          <path d="M110 290C120 225 190 210 250 200S300 172 318 190S330 260 360 270S460 285 505 250L550 194"/>
         </g>
         <!-- outlet -->
-        <path d="M550 215H625" fill="none" stroke="#6d9fb0" stroke-width="9"/>
-        <path class="flow" d="M555 215H625" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+        <path d="M550 194H625" fill="none" stroke="#6d9fb0" stroke-width="9"/>
+        <path class="flow" d="M555 194H625" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
 
         <!-- circuit -->
         <path d="M180 312V100H578V248H532" fill="none" stroke="#94380f" stroke-width="2.5"/>
         <path class="flow electrons" d="M180 312V100H578V248H532" fill="none" stroke="#f3b33d" stroke-width="4" stroke-linecap="round"/>
         <rect x="392" y="88" width="66" height="24" fill="#e9e7e2" stroke="#16191c" stroke-width="2"/>
         <text x="425" y="106" text-anchor="middle" font-size="18">R</text>
-        <circle cx="520" cy="100" r="22" fill="#e9e7e2" stroke="#16191c" stroke-width="2"/>
-        <text x="520" y="107" text-anchor="middle" font-size="20" font-weight="600">V</text>
+        <path d="M374 100V60H476V100" fill="none" stroke="#94380f" stroke-width="2.5"/>
+        <path d="M374 100h.1M476 100h.1" stroke="#94380f" stroke-width="9" stroke-linecap="round"/>
+        <circle cx="425" cy="60" r="21" fill="#e9e7e2" stroke="#16191c" stroke-width="2"/>
+        <text x="425" y="67" text-anchor="middle" font-size="20" font-weight="600">V</text>
 
         <!-- dimension line -->
         <path d="M45 372H555M45 362v20M555 362v20M306 364v16" fill="none" stroke="#4d565e" stroke-width="1.5"/>
@@ -127,26 +131,27 @@ css: /assets/research.css
           <circle cx="306" cy="150" r="17"/><text x="306" y="150" dy=".35em">3</text>
           <circle cx="475" cy="180" r="17"/><text x="475" y="180" dy=".35em">4</text>
           <circle cx="260" cy="100" r="17"/><text x="260" y="100" dy=".35em">5</text>
-          <circle cx="610" cy="182" r="17"/><text x="610" y="182" dy=".35em">6</text>
+          <circle cx="610" cy="160" r="17"/><text x="610" y="160" dy=".35em">6</text>
         </g>
       </svg>
       <figcaption>Side view, not to scale. Colours and movement are illustrative. Redrawn from the thesis, Figure 3.3.</figcaption>
+      <label class="still"><input type="checkbox" id="still"> Pause movement</label>
     </figure>
     <ol class="steps">
       <li><b>Dosing.</b> A timed pump feeds 20 L of leachate at a time into the bottom of the first compartment.</li>
-      <li><b>Anode compartment.</b> Solids settle into the stone dust. Bacteria on the buried mesh eat organic matter and pass electrons to the metal.</li>
+      <li><b>Anode compartment.</b> Solids settle into the stone dust. As in a microbial fuel cell, bacteria on the buried mesh eat organic matter and pass electrons to the metal.</li>
       <li><b>Baffle.</b> The water rises and spills over the wall, which slows it and spreads it out.</li>
       <li><b>Planted compartment.</b> <i>Canna indica</i> and its roots give more bacteria a home, take up nutrients and add some oxygen.</li>
-      <li><b>Circuit.</b> The electrons travel along a wire, through a resistor, to the second mesh. A multimeter reads the voltage.</li>
+      <li><b>Circuit.</b> The electrons travel along a wire, through a resistor, to the second mesh. A multimeter across the resistor reads the voltage.</li>
       <li><b>Outlet.</b> Treated water leaves, and is sampled every week.</li>
     </ol>
     <div class="pair">
       <figure>
-        <img src="{{ '/assets/leachate/electrode.jpg' | relative_url }}" width="795" height="482" loading="lazy" alt="A square sheet of fine metal mesh over a black layer, lying on concrete.">
-        <figcaption>Electrode: steel mesh with coal, 24 × 30 inches</figcaption>
+        <img src="{{ '/assets/leachate/electrode.webp' | relative_url }}" width="795" height="482" loading="lazy" alt="A square sheet of fine metal mesh over a black layer, lying on concrete.">
+        <figcaption>Electrode: steel mesh with coal</figcaption>
       </figure>
       <figure>
-        <img src="{{ '/assets/leachate/stone-dust.jpg' | relative_url }}" width="422" height="316" loading="lazy" alt="Close view of small grey and brown stone chips.">
+        <img src="{{ '/assets/leachate/stone-dust.webp' | relative_url }}" width="422" height="316" loading="lazy" alt="Close view of small grey and brown stone chips.">
         <figcaption>Filter bed: stone dust, 0.3 to 2.83 mm</figcaption>
       </figure>
     </div>
@@ -158,7 +163,7 @@ css: /assets/research.css
   <div class="viz">
     <p class="lead">What was in the water going in, halfway through, and coming out.</p>
     <fieldset class="switch">
-      <legend>Contact time: how long each dose stays in</legend>
+      <legend>Contact period: time between 20 L doses</legend>
       <label><input type="radio" name="contact" id="ct4"> 4 hours <small>120 L a day</small></label>
       <label><input type="radio" name="contact" id="ct8" checked> 8 hours <small>60 L a day</small></label>
     </fieldset>
@@ -181,14 +186,14 @@ css: /assets/research.css
       </li>
       {% endfor %}
     </ul>
-    <p class="note">Each pollutant has its own scale. “Halfway” is the sample taken after the first compartment.</p>
+    <p class="note">Each pollutant has its own scale. “Halfway” is the sample taken after the first compartment. Scales are set again for each contact period. Percentages are the thesis’s own, and the values shown are rounded.</p>
   </div>
 </section>
 
 <section class="wide" id="compare">
   <h2><span>05</span> 4 hours or 8?</h2>
   <div>
-    <p class="lead">Longer contact did clearly better on organic pollution, solids and nitrate. Shorter contact treated twice as much water, and did better on phosphorus, <i>E. coli</i> and nitrite.</p>
+    <p class="lead">The 8-hour weeks removed a larger share of BOD, suspended solids and nitrate. The 4-hour weeks treated twice as much water, removed more grams of BOD and COD a day, and did better on phosphorus, <i>E. coli</i> and nitrite.</p>
     <p class="legend"><span><i class="s1"></i> 4 hours</span><span><i class="s2"></i> 8 hours</span></p>
     <ul class="compare">
       {% for p in d.params %}
@@ -203,16 +208,16 @@ css: /assets/research.css
       </li>
       {% endfor %}
     </ul>
-    <p class="note">Share removed between inlet and outlet. A bar to the left of the line means more came out than went in. The two periods ran one after the other and the leachate differed in strength, so compare them with care.</p>
+    <p class="note">Share removed between inlet and outlet. A bar to the left of the line means more came out than went in. The 8-hour weeks came second, with older plants and weaker or stronger leachate depending on the measure, so compare with care.</p>
   </div>
 </section>
 
 <section class="wide" id="power">
   <h2><span>06</span> The electricity</h2>
   <div>
-    <p class="lead">While it cleaned, the wetland held a steady 49 to 59 millivolts through a full day.</p>
+    <p class="lead">While treating the leachate, the wetland held a steady 49 to 59 millivolts through a full day.</p>
     <p class="legend"><span><i class="s1"></i> 4 hours</span><span><i class="s2"></i> 8 hours</span></p>
-    <div class="line" role="img" aria-label="Voltage over one day. With 4-hour contact it stayed between 51 and 59 millivolts, with 8-hour contact between 49 and 55.">
+    <div class="line" role="img" aria-label="Voltage over one day. In the 4-hour weeks it stayed between 51 and 59 millivolts, in the 8-hour weeks between 49 and 55.">
       <div class="y" aria-hidden="true"><span style="top:0">70 mV</span><span style="top:28.57%">50</span><span style="top:57.14%">30</span><span style="top:85.71%">10</span></div>
       <div class="plot">
         <svg viewBox="0 0 1450 70" preserveAspectRatio="none" aria-hidden="true">
@@ -223,24 +228,24 @@ css: /assets/research.css
         </svg>
         {% for v in d.voltage %}
         {%- assign x = v.t | times: 100.0 | divided_by: 1450 | round: 2 -%}
-        <span class="dot s1" style="left:{{ x }}%;top:{{ 70 | minus: v.p1 | times: 100.0 | divided_by: 70 | round: 2 }}%" title="4 hours, {{ v.t }} min after dosing: {{ v.p1 }} mV"></span>
-        <span class="dot s2" style="left:{{ x }}%;top:{{ 70 | minus: v.p2 | times: 100.0 | divided_by: 70 | round: 2 }}%" title="8 hours, {{ v.t }} min after dosing: {{ v.p2 }} mV"></span>
+        <span class="dot s1" style="left:{{ x }}%;top:{{ 70 | minus: v.p1 | times: 100.0 | divided_by: 70 | round: 2 }}%" title="4-hour weeks, minute {{ v.t }}: {{ v.p1 }} mV"></span>
+        <span class="dot s2" style="left:{{ x }}%;top:{{ 70 | minus: v.p2 | times: 100.0 | divided_by: 70 | round: 2 }}%" title="8-hour weeks, minute {{ v.t }}: {{ v.p2 }} mV"></span>
         {% endfor %}
       </div>
       <div class="x" aria-hidden="true"><span style="left:0">0 h</span><span style="left:24.83%">6 h</span><span style="left:49.66%">12 h</span><span style="left:74.48%">18 h</span><span style="left:99.31%">24 h</span></div>
     </div>
 
-    <h3 class="sub">How small is that?</h3>
+    <h3 class="sub">How small is that voltage?</h3>
     <dl class="scale">
       <div><dt>One AA battery</dt><dd><i style="--w:100%"></i></dd><dd>1,500 mV</dd></div>
       <div><dt>This wetland</dt><dd><i class="us" style="--w:3.7%"></i></dd><dd>≈ 55 mV</dd></div>
     </dl>
-    <p>It will not light a house. What it shows is that bacteria cleaning the water can push a measurable current through a wire, with no power source added to the electrodes.</p>
+    <p>It will not light a house, and voltage is not power: the usable power is far smaller than a battery’s. The voltage appeared with no power source added to the electrodes. In microbial fuel cells this is put down to bacteria, but this study did not test that.</p>
     <details>
       <summary>All voltage readings</summary>
       <div class="scroll">
         <table>
-          <caption>Millivolts by minutes after dosing.</caption>
+          <caption>Millivolts by minutes from the start of the readings.</caption>
           <thead><tr><th scope="col">Minutes</th><th scope="col">4-hour contact</th><th scope="col">8-hour contact</th></tr></thead>
           <tbody>
             {% for v in d.voltage %}<tr><th scope="row">{{ v.t }}</th><td>{{ v.p1 }}</td><td>{{ v.p2 }}</td></tr>
@@ -256,7 +261,7 @@ css: /assets/research.css
   <h2><span>07</span> Why it matters</h2>
   <div>
     <ul class="why">
-      <li><b>Cleaner water.</b> With 8 hours of contact, most of the organic pollution and suspended solids stayed behind.</li>
+      <li><b>Cleaner water.</b> In the 8-hour weeks, most of the BOD and suspended solids stayed behind.</li>
       <li><b>Ordinary materials.</b> Stone dust, steel mesh, coal and a garden plant from a local nursery.</li>
       <li><b>Little machinery.</b> A small timed pump does the feeding. There is no aeration blower.</li>
       <li><b>Tested on the real thing.</b> Actual Amin Bazar leachate, outdoors in Dhaka's weather.</li>

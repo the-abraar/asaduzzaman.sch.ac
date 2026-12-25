@@ -6,6 +6,7 @@ Site of Engr. Mohammad Asaduzzaman Parvez (Mishal). Static, built by GitHub Page
 
 Copy `_ideas/_template.md` to `_ideas/short-name.md`, set the title, write, commit and push.
 It can be done on github.com. The Ideas page lists the titles; each opens its own page.
+The Ideas link appears in the menu once there is an idea; add `https://asaduzzaman.sch.ac/ideas/` to `llms.txt` then.
 
 ## Edit the profile
 
