@@ -1,0 +1,25 @@
+# Literature (accessed 2026-12-26)
+
+| Work | URL | What it found | How this differs |
+|---|---|---|---|
+| Sarwar et al. 2023, CMAQ against the Dhaka embassy monitor, 2016-2021 (peer reviewed, Atmospheric Environment) | https://cfpub.epa.gov/si/si_public_record_report.cfm?dirEntryId=359167&Lab=CEMM | CMAQ (108 km) reproduces the seasonal cycle, underpredicts winter PM2.5 (normalised mean bias 13-32% low). Record page opened, not the full paper | Different model; no CAMS, no upgrade test |
+| turjoy-24/Dhaka-aqi (unreviewed) | https://github.com/turjoy-24/Dhaka-aqi | CAMS against the embassy feed, Sep 2022-Mar 2025, 840 days: 50 vs 104 ug/m3; low-cost sensors also about 1.3-2.7x CAMS | Already shows the low bias; no before/after upgrade split |
+| fardinabdullah/openwindow-dhaka (unreviewed student project) | https://github.com/fardinabdullah/openwindow-dhaka | CAMS 1-hour-ahead mean error 61.4 ug/m3 raw, 38.3 corrected with recent errors, Jan 2024-Mar 2025; reference implied to be the embassy | Rolling correction over the upgrade; here one frozen ratio, tested only after it |
+| mevan101/Air_Hack PR 25 (unreviewed) | https://github.com/mevan101/Air_Hack/pull/25 | Machine-learning correction of CAMS on low-cost sensors; RMSE 74 to 43 on held-out areas | Different reference and method |
+| CAMS news, 30 Jan 2025 (not peer reviewed) | https://atmosphere.copernicus.eu/hazy-start-year-south-and-southeast-asia | Says forecasts agree well with measurements in New Delhi and Islamabad; says nothing about Dhaka | A reminder that the Dhaka result need not hold elsewhere |
+| HyAQMet dataset paper, Geoscience Data Journal (unverified: page refused the fetch) | https://rmets.onlinelibrary.wiley.com/doi/10.1002/gdj3.70111 | Search summary only: compares CAMS EAC4 (a reanalysis) with the embassy and a DoE station and notes a high tendency in South Asia | Different CAMS product; contents not checked |
+| CAMS-BD dataset (DoE stations, 2012 to Jan 2025, CC BY 4.0) | https://data.mendeley.com/datasets/hwmzyh5w4w/1 | Hourly station data with documented quality issues | Used as second monitor |
+| Cycle 48r1, 27 Jun 2023 | https://forum.ecmwf.int/t/cams-model-cy48r1-successfully-upgraded-on-27-june-2023/1299 | Dust scheme changed, secondary organic aerosol added | Reason to fit only on 2023-24 |
+| Cycle 49r1, 12 Nov 2024 | https://forum.ecmwf.int/t/cams-model-cy49r1-successfully-upgraded-on-12-november-2024/7622 | Changes to aerosol and reactive gas modelling | The upgrade tested |
+| Cycle 50r1, 12 May 2026 | https://atmosphere.copernicus.eu/cams-global-system-gets-upgrade | Further upgrade | Why results are historical only |
+| Open-Meteo air quality API | https://open-meteo.com/en/docs/air-quality-api | CAMS global is about 45 km, from Aug 2022; PM2.5 is an instant value | Model source |
+
+## Searches run
+- CAMS PM2.5 evaluation Dhaka US embassy monitor bias Bangladesh Copernicus model validation
+- Bangladesh PM2.5 reanalysis CAMS EAC4 MERRA-2 comparison ground observations Dhaka peer-reviewed bias correction
+- evaluation of CAMS global forecast PM2.5 against US embassy monitors South Asia cities underestimation winter
+- "Dhaka" CAMS forecast PM2.5 underestimation observations 2023 2024 study journal air quality model evaluation
+- "CAMS" global forecast PM2.5 bias correction ground monitors Dhaka Kolkata Delhi ratio 2024 peer reviewed
+- HyAQMet, US-embassy PM2.5 forecasting, and the Sarwar paper by title
+
+No peer-reviewed test of the CAMS global forecast against Dhaka monitors across a model upgrade was found in these searches.

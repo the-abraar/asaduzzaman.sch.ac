@@ -5,6 +5,9 @@
 ## Links
 - [Website](https://asaduzzaman.sch.ac/)
 - [Research: landfill leachate wetland](https://asaduzzaman.sch.ac/research/landfill-leachate/)
+- [Ideas](https://asaduzzaman.sch.ac/ideas/)
+- [Idea, preliminary and AI-drafted: model PM2.5 over Dhaka](https://asaduzzaman.sch.ac/ideas/dhaka-pm25-model/)
+- [Idea, preliminary and AI-drafted: e-waste trade records](https://asaduzzaman.sch.ac/ideas/ewaste-trade-records/)
 - [Email](mailto:asaduzzaman.apm@gmail.com)
 
 ## Research

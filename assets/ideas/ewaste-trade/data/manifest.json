@@ -1,0 +1,192 @@
+{
+ "bd_own_M_8549_2022.json": {
+  "accessed": "2026-12-26",
+  "sha256": "fa957161fee63f4218c72fb2ce56b6848954f33bc4752b1f578aad7f5b563cb8",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2022&reporterCode=50&partnerCode=0&flowCode=M&cmdCode=8549&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "bd_own_M_8549_2023.json": {
+  "accessed": "2026-12-26",
+  "sha256": "f3680a1dd8407c30d82902892c8744a6b5c616f6f817fbcff9545710ea68f763",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&reporterCode=50&partnerCode=0&flowCode=M&cmdCode=8549&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "bd_own_M_8549_2024.json": {
+  "accessed": "2026-12-26",
+  "sha256": "cb37289c748151394165fc868c98cf4949e12c588f76bb973a7170a364d1774d",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2024&reporterCode=50&partnerCode=0&flowCode=M&cmdCode=8549&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "bd_own_M_8549_2025.json": {
+  "accessed": "2026-12-26",
+  "sha256": "f3680a1dd8407c30d82902892c8744a6b5c616f6f817fbcff9545710ea68f763",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=50&partnerCode=0&flowCode=M&cmdCode=8549&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "bd_own_M_TOTAL_2022.json": {
+  "accessed": "2026-12-26",
+  "sha256": "74fb9e013d2918f975bfabd9d7de6ec6c766547ddfcbaed48bfea66fe1eb2e96",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2022&reporterCode=50&partnerCode=0&flowCode=M&cmdCode=TOTAL&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "bd_own_M_TOTAL_2023.json": {
+  "accessed": "2026-12-26",
+  "sha256": "f3680a1dd8407c30d82902892c8744a6b5c616f6f817fbcff9545710ea68f763",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&reporterCode=50&partnerCode=0&flowCode=M&cmdCode=TOTAL&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "bd_own_M_TOTAL_2024.json": {
+  "accessed": "2026-12-26",
+  "sha256": "abfcedadc0d00b569b74638799519831d5e902e849c7a0e480ad2bf9740c068f",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2024&reporterCode=50&partnerCode=0&flowCode=M&cmdCode=TOTAL&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "bd_own_M_TOTAL_2025.json": {
+  "accessed": "2026-12-26",
+  "sha256": "0f48794e774fadb67770df6eadb0f3844d14aca4dc4c12226de2e63facc771ad",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=50&partnerCode=0&flowCode=M&cmdCode=TOTAL&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "bd_own_X_8549_2022.json": {
+  "accessed": "2026-12-26",
+  "sha256": "4d4d50d68a2e424a6fd3461f39fd7f6c40a78f2cf03ae9b7c1dc57c5e1a7e305",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2022&reporterCode=50&partnerCode=0&flowCode=X&cmdCode=8549&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "bd_own_X_8549_2023.json": {
+  "accessed": "2026-12-26",
+  "sha256": "d5b6bec2ca12c01d3de898153073fea5196e40f417bf4617352282e5478ee1bd",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&reporterCode=50&partnerCode=0&flowCode=X&cmdCode=8549&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "bd_own_X_8549_2024.json": {
+  "accessed": "2026-12-26",
+  "sha256": "8e1f30b35753d139a966a122d83a73b0a8cae70c7df5ca6c9d94292b64964a77",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2024&reporterCode=50&partnerCode=0&flowCode=X&cmdCode=8549&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "bd_own_X_8549_2025.json": {
+  "accessed": "2026-12-26",
+  "sha256": "d0921c08888e4e2c81b093eb88a3901a5baccbe8cc3163b9fb49ac4fb39814bc",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=50&partnerCode=0&flowCode=X&cmdCode=8549&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "bd_own_X_TOTAL_2022.json": {
+  "accessed": "2026-12-26",
+  "sha256": "d5b6bec2ca12c01d3de898153073fea5196e40f417bf4617352282e5478ee1bd",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2022&reporterCode=50&partnerCode=0&flowCode=X&cmdCode=TOTAL&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "bd_own_X_TOTAL_2023.json": {
+  "accessed": "2026-12-26",
+  "sha256": "d5b6bec2ca12c01d3de898153073fea5196e40f417bf4617352282e5478ee1bd",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&reporterCode=50&partnerCode=0&flowCode=X&cmdCode=TOTAL&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "bd_own_X_TOTAL_2024.json": {
+  "accessed": "2026-12-26",
+  "sha256": "0f48794e774fadb67770df6eadb0f3844d14aca4dc4c12226de2e63facc771ad",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2024&reporterCode=50&partnerCode=0&flowCode=X&cmdCode=TOTAL&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "bd_own_X_TOTAL_2025.json": {
+  "accessed": "2026-12-26",
+  "sha256": "bc81fed4897c354a66d10ffaaa3b2a0fb2d62a32e2cdc456be5989bef0a21e2b",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&reporterCode=50&partnerCode=0&flowCode=X&cmdCode=TOTAL&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "exports_to_bd_7404_2022.json": {
+  "accessed": "2026-12-26",
+  "sha256": "c3150b9cce47c361fa799429b1aeece7db0713ad2ee27b735882c8e40064150c",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2022&partnerCode=50&flowCode=X&cmdCode=7404&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "exports_to_bd_8448_2022.json": {
+  "accessed": "2026-12-26",
+  "sha256": "5e2223946381cc25d14e1c8282aa7ec03eee54d89cd9befab2b20b067eee57ec",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2022&partnerCode=50&flowCode=X&cmdCode=8448&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "exports_to_bd_8473_2022.json": {
+  "accessed": "2026-12-26",
+  "sha256": "6117bca0c1ebbdee947d9b9ecd401379a6c4fd31c9cf894270555978e666febe",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2022&partnerCode=50&flowCode=X&cmdCode=8473&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "exports_to_bd_8517_2022.json": {
+  "accessed": "2026-12-26",
+  "sha256": "f9e567d28812efb0badcc084171cc40dcf38fbda7ff27d7ecb62fe5957d8eed7",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2022&partnerCode=50&flowCode=X&cmdCode=8517&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "exports_to_bd_8548_2022.json": {
+  "accessed": "2026-12-26",
+  "sha256": "e6798456c06c599980978aae20e2566a64428498f6c05f2764cc04761b773140",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2022&partnerCode=50&flowCode=X&cmdCode=8548&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "exports_to_bd_8549_2022.json": {
+  "accessed": "2026-12-26",
+  "sha256": "33f1127092703eb248a5b2fa24e6abc3fb654139a874a7caaa9b08fa88ff5ab4",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2022&partnerCode=50&flowCode=X&cmdCode=8549&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "exports_to_bd_8549_2023.json": {
+  "accessed": "2026-12-26",
+  "sha256": "ae1c5ff9c5e03ebd1dd871762a4cad4bfbdd06c40a9728bc9c229102b07e67f4",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&partnerCode=50&flowCode=X&cmdCode=8549&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "exports_to_bd_8549_2024.json": {
+  "accessed": "2026-12-26",
+  "sha256": "144a5d4786f406087702b7d6fafb14aba1cef7bec7519bd8eaf08feb3e7b814e",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2024&partnerCode=50&flowCode=X&cmdCode=8549&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "exports_to_bd_8549_2025.json": {
+  "accessed": "2026-12-26",
+  "sha256": "865e5a59389c58c9dea3be828a083ceff8556c0056108e2eb340284429c96892",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&partnerCode=50&flowCode=X&cmdCode=8549&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "exports_to_bd_total_2022.json": {
+  "accessed": "2026-12-26",
+  "sha256": "6d5cacfdb1350b7ccb7e577da33763b10604b999a56ac19227908d59b5d2ab78",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2022&partnerCode=50&flowCode=X&cmdCode=TOTAL&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "exports_to_bd_total_2023.json": {
+  "accessed": "2026-12-26",
+  "sha256": "74105d0372d753d11849b4d9495956cc7baf0263cfc021ee32e70c97f720aeb3",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&partnerCode=50&flowCode=X&cmdCode=TOTAL&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "exports_to_bd_total_2024.json": {
+  "accessed": "2026-12-26",
+  "sha256": "928024b5ccc3aa16a56dcb3c432f32e5829977ac9b780db45119099dac8b5013",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2024&partnerCode=50&flowCode=X&cmdCode=TOTAL&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "exports_to_bd_total_2025.json": {
+  "accessed": "2026-12-26",
+  "sha256": "a75d8b0aa47d25eaa4e8ff186ddb89491d7335e922c804326ef3235f4d3ce03b",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&partnerCode=50&flowCode=X&cmdCode=TOTAL&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "imports_from_bd_8549_2022.json": {
+  "accessed": "2026-12-26",
+  "sha256": "de9fab7d0d2f3bd93a490adf97ea0f35fa96486becbd917db1001ed6096b7c87",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2022&partnerCode=50&flowCode=M&cmdCode=8549&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "imports_from_bd_8549_2023.json": {
+  "accessed": "2026-12-26",
+  "sha256": "62428155775010a1b0d8c625f054c1815e39d70215d5621434a848c7f35937c7",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&partnerCode=50&flowCode=M&cmdCode=8549&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "imports_from_bd_8549_2024.json": {
+  "accessed": "2026-12-26",
+  "sha256": "85c62d26cb113bce43ba886cd10ce1570c49bd0f5bedbfb1cf9d7c5344789bb4",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2024&partnerCode=50&flowCode=M&cmdCode=8549&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "imports_from_bd_8549_2025.json": {
+  "accessed": "2026-12-26",
+  "sha256": "52c55768874f987aa03418a5073963adb2481c638f37e06dcd8e900e4d395427",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&partnerCode=50&flowCode=M&cmdCode=8549&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "imports_from_bd_total_2022.json": {
+  "accessed": "2026-12-26",
+  "sha256": "e2262e54b307c232f756b4472975f1d2a919f627618ef64fc857ccc2aa79ab7e",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2022&partnerCode=50&flowCode=M&cmdCode=TOTAL&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "imports_from_bd_total_2023.json": {
+  "accessed": "2026-12-26",
+  "sha256": "ebc34c3cbb3b3748b5d1fc7d30f84230571759e4d7a9e8e8082f484db89d51ba",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2023&partnerCode=50&flowCode=M&cmdCode=TOTAL&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "imports_from_bd_total_2024.json": {
+  "accessed": "2026-12-26",
+  "sha256": "607e3d2d604267effd015a70796c63a64515b50d4eac4b8fe3e3a6dd9c8de8b9",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2024&partnerCode=50&flowCode=M&cmdCode=TOTAL&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "imports_from_bd_total_2025.json": {
+  "accessed": "2026-12-26",
+  "sha256": "0759051bbd793327343062a9512c6a0de0c286644700640c8319fa1bfc3afbc2",
+  "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?period=2025&partnerCode=50&flowCode=M&cmdCode=TOTAL&motCode=0&partner2Code=0&customsCode=C00"
+ },
+ "tib.pdf": {
+  "accessed": "2026-12-26",
+  "sha256": "dee8062505efd724d044f528b5bc7a023fd0916cc7b7134b55b6bfd9ba8bec07",
+  "url": "https://ti-bangladesh.org/images/2025/report/e-waste-management/Full-Report-on-e-Waste-Management-En.pdf?v=1.2"
+ }
+}

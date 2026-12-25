@@ -1,0 +1,11 @@
+{
+  "note": "Transcribed by hand from data/tib.pdf. 'page' is the printed page number (PDF page = printed + 7). approx=true values were read from unlabelled chart bars (pixel heights on a 300 dpi render).",
+  "imports_t": {"page": 30, "approx": false, "values": {"2022": 14625, "2023": 96, "2024": 264}},
+  "imports_total_t_text": {"page": 30, "value": 14985},
+  "imports_value_usd_text": {"page": 30, "value": 700000, "period": "2022-2024"},
+  "exports_total_t_text": {"page": 30, "value": 4040, "period_stated": null},
+  "exports_t_by_year": {"page": 49, "approx": true, "source": "customs", "values": {"2022": 75, "2023": 1160, "2024": 1780, "2025": 1010}},
+  "exports_t_by_destination": {"page": 50, "approx": true, "period_stated": null, "values": {"Malaysia": 1960, "South Korea": 810, "Netherlands": 440, "Japan": 250, "Germany": 230, "France": 170, "United Arab Emirates": 170, "Pakistan": 0}},
+  "year_basis_stated": "not stated (calendar or fiscal) for the e-waste trade figures",
+  "data_collection_page_6": "May to October 2025"
+}

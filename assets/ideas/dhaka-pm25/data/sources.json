@@ -1,0 +1,17 @@
+{
+ "openaq_8415.zip": {
+  "url": "https://openaq-data-archive.s3.amazonaws.com/?list-type=2&prefix=records/csv.gz/locationid=8415/",
+  "accessed": "2026-12-26",
+  "sha256": "e53c12eafb336834d973d22a74532fd03801bd8f084a38bb8fa39c9ec92d066e"
+ },
+ "openmeteo_cams_global.json": {
+  "url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=23.796373&longitude=90.424614&hourly=pm2_5&start_date=2022-08-01&end_date=2025-03-31&timezone=Asia%2FDhaka&domains=cams_global",
+  "accessed": "2026-12-26",
+  "sha256": "fb557d53b5aec56b29238965c52a39458b93684f5efb72218a9c1b85bcce3001"
+ },
+ "CAMS-BD.zip": {
+  "url": "https://data.mendeley.com/public-files/datasets/hwmzyh5w4w/files/ab4e3839-ae55-43d0-beb7-a65672cd9297/file_downloaded",
+  "accessed": "2026-12-26",
+  "sha256": "d9bec4d0d6dd7696f6f6b4c95ee03eaa04139b55481a1db6267d153991e04ecc"
+ }
+}

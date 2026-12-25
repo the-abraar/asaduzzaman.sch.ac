@@ -1,0 +1,23 @@
+# Literature (pages opened 2026-12-26)
+
+| Work | URL | What it found | How this differs |
+|---|---|---|---|
+| TIB, E-Waste Management in Bangladesh (full report) | https://ti-bangladesh.org/images/2025/report/e-waste-management/Full-Report-on-e-Waste-Management-En.pdf?v=1.2 | From customs: 14,985 t imported under HS 8549 in 2022-24, about USD 700,000; 4,040 t exported; calls Bangladesh a net importer; notes textile machinery spare parts among the import lines and possible under-counting | Adds the partner-country side and the year split |
+| Mongabay, 9 June 2026 | https://news.mongabay.com/2026/06/illegal-e-waste-trade-turns-bangladesh-into-net-importer/ | From an NBR document: 40 importers under HS 8549; one importer says a part it declared under HS 9031 was changed to 8549 during clearance; no formal NBR response. Gives the period as 2022-2025 | Press report, not a data check |
+| Mongabay, 5 May 2026 | https://news.mongabay.com/2026/05/the-digital-graveyard-is-bangladesh-becoming-chinas-e-waste-back-door/ | Repeats TIB totals; interviewees describe informal routes | No mirror comparison |
+| Kellenberg and Levinson, NBER w19533 (2013) | https://econpapers.repec.org/RePEc:nbr:nberwo:19533 | Bilateral waste shipment data across many countries; "almost no evidence" the Basel Convention reduced waste shipments | Uses trade data for waste, does not test one country's figures |
+| Lepawsky, limits of e-waste trade statistics | https://scalar.usc.edu/works/reassembling-rubbish/how-do-we-know-e-waste-electronic-discards-and-the-double-social-life-of-trade-statistics | No agreed definition of e-waste; no new/used split; unrecorded trade is invisible | Written as a general caution |
+| Global Transboundary E-waste Flows Monitor 2022 (summary page) | https://ewastemonitor.info/gtf-2022/ | Of 5.1 Mt crossing borders in 2019, 3.3 Mt moved in an uncontrolled way | Global estimate |
+| UN guidelines on bilateral asymmetry (2019) | https://comtradeapi.un.org/files/v1/app/wiki/Guidelines_on_Analyzing_and_Reducing_Bilateral_Asymmetry-23_Apr_2019.pdf | Mirror figures differ through coverage, CIF/FOB valuation, partner attribution, re-exports, classification, timing and other reasons | The general expectation the result is read against |
+
+## Searches run (web search, 2026-12-26)
+1. mirror trade statistics discrepancy waste and scrap e-waste illegal trade UN Comtrade study
+2. Bangladesh e-waste import export trade data HS 8549 Comtrade analysis 2024 2025
+3. HS 2022 heading 8549 new code trade data analysis classification problems
+4. TIB e-waste Bangladesh net importer 14,985 tonnes news customs response
+5. Kellenberg Levinson Basel Convention mirror trade data waste
+6. Lepawsky global trade in electronic discards UN Comtrade
+7. Global Transboundary E-waste Flows Monitor 2022 trade statistics limitations
+8. UN Comtrade bilateral asymmetries reasons
+
+These found no published partner-record check of TIB's figures. They are not a systematic review.
